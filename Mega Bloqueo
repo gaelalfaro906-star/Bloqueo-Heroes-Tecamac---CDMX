@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noticia: Bloqueo a las 6 PM en Los Héroes (Tecámac) hacia CDMX</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f8f9fa; color: #212529; }
+    header { background: #343a40; color: white; padding: 20px; text-align: center; }
+    main { max-width: 800px; margin: 20px auto; padding: 15px; }
+    h1 { font-size: 1.8rem; margin-bottom: 5px; }
+    .meta { color: #6c757d; font-size: 0.9rem; margin-bottom: 15px; }
+    .image { margin: 20px 0; text-align: center; }
+    .image img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #dee2e6; }
+    footer { text-align: center; font-size: 0.85rem; margin-top: 30px; color: #6c757d; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🔴 Hoy hubo un bloqueo vial</h1>
+  </header>
+
+  <main>
+    <p class="meta">📍 Tramo: Los Héroes (Tecámac) → Ciudad de México | ⏰ Hora: <strong>6:00 PM (hoy)</strong></p>
+
+    <p>Este <strong>bloqueo vehicular</strong> se registró esta tarde en el tramo que conecta Los Héroes (Tecámac) con la Ciudad de México. Reportes ciudadanos indican que varios kilómetros de la vía quedaron completamente detenidos debido a la congestión.</p>
+
+    <div class="image">
+      <img src="https://via.placeholder.com/800x450?text=Imagen+IA+1+-+Bloqueo+vehicular+en+autopista" alt="Imagen IA del bloqueo en la autopista">
+      <p class="meta">Imagen generada por IA: vista general del bloqueo</p>
+    </div>
+
+    <div class="image">
+      <img src="https://via.placeholder.com/800x450?text=Imagen+IA+2+-+Autos+y+camiones+detenidos" alt="Imagen IA de autos y camiones detenidos">
+      <p class="meta">Imagen generada por IA: autos y camiones detenidos</p>
+    </div>
+
+    <h2>Detalles del hecho</h2>
+    <ul>
+      <li>💥 Causa: Congestión masiva y detenciones en ambos sentidos.</li>
+      <li>📍 Zona afectada: carriles centrales y laterales del tramo señalado.</li>
+      <li>🚗 Impacto: Tráfico lentificado y largas filas de vehículos.</li>
+    </ul>
+
+    <p>Las autoridades recomiendan <strong>evitar la ruta</strong> temporalmente y utilizar vías alternas hasta que se normalice la circulación.</p>
+  </main>
+
+  <footer>
+    Página generada automáticamente — Noticia simulada con IA.
+  </footer>
+
+</body>
+</html>
